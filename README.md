@@ -1,7 +1,7 @@
 # Tickoff — a simple to-do list app with accounts
 
-**Live app:** _LIVE_URL_
-**Test account:** `judge@tickoff.test` / `_TEST_PASSWORD_` (has three lists with a mix of done and open items)
+**Live app:** https://tickoff-todo.vercel.app
+**Test account:** `judge@tickoff.test` / `Tickoff-Judge-2026` (has three lists with a mix of done and open items)
 
 ## What was built
 
@@ -95,3 +95,4 @@ scripts/seed.mjs           demo-data seeder that goes through the public API
 - Items are ordered by creation time (open first, done last); there is no manual drag-and-drop reordering.
 - Lists aren't updated live across open tabs or devices; a refresh shows changes made elsewhere.
 - Tests are run manually (`npm test`) rather than on CI.
+- The repo has no `package-lock.json`, so `npm install` resolves the newest versions within the ranges in `package.json` (Next.js is pinned to 16.5.1).
